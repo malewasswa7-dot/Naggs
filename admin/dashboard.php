@@ -1,0 +1,3 @@
+<?php session_start(); if(!isset($_SESSION['admin'])){header('Location: login.php');exit;} ?>
+<!DOCTYPE html><html><head><title>Admin Dashboard</title><link rel="stylesheet" href="../common.css"></head><body><main class="page"><h2>Admin Dashboard</h2><div class="grid"><a class="link-box" href="add_news.php">Add News</a><a class="link-box" href="manage_news.php">Manage News</a><a class="link-box" href="add_gallery.php">Upload Gallery</a><a class="link-box" href="applications.php">View Applications</a><a class="link-box" href="logout.php">Logout</a></div></main><script src="../js/script.js"></script>
+</body></html>
